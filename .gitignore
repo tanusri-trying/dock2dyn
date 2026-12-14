@@ -225,3 +225,4 @@ __marimo__/
 # dock2dyn generated files
 *.pdbqt
 vina_log.txt
+results/
