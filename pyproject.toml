@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dock2dyn"
+version = "0.1.0"
+description = "Automated docking to molecular dynamics pipeline: AutoDock Vina, GROMACS, MDAnalysis"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy", "typer", "jinja2", "MDAnalysis", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

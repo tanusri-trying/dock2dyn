@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# dock2dyn generated files
+*.pdbqt
+vina_log.txt
