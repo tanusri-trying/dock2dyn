@@ -226,3 +226,4 @@ __marimo__/
 *.pdbqt
 vina_log.txt
 results/
+examples/md/
