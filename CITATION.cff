@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "dock2dyn: automated docking-to-molecular-dynamics pipeline"
+type: software
+version: 0.1.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/tanusri-trying/dock2dyn"
+authors:
+  - family-names: "Maji"
+    given-names: "Tanusri"
+keywords:
+  - molecular dynamics
+  - molecular docking
+  - GROMACS
+  - AutoDock Vina
+  - bioinformatics
