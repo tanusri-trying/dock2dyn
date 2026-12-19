@@ -134,7 +134,7 @@ AutoDock Vina, Open Babel, acpype with AmberTools (GAFF2, AM1-BCC), GROMACS, MDA
 - I made a real mistake: during the first NVT run only the protein was restrained, because acpype does not add the ligand restraint block itself. I only noticed when my grep for POSRES in the ligand file printed nothing. I added the block and reran NVT.
 - Ligand RMSD can mislead. Benzene is a flat ring that flips inside its cavity, so its RMSD jumped around even though it never left the pocket. The distance from the pocket centre and the contact count told the real story.
 - I checked every equilibration stage before moving on: about 300 K after NVT, and a density of about 1017 kg/m3 after NPT.
-- Long jobs need babysitting. I ran the 500 ps simulation in the background with nohup, and had to learn how to check on it and resume it from the checkpoint when my terminal window changed.
+- I ran the 500 ps simulation in the background with nohup, and had to learn how to check on it and resume it from the checkpoint when my terminal window changed.
 - Writing code in small pieces and running py_compile after each piece saved me, because large pastes into the terminal kept getting scrambled.
 - Turning a workflow I did by hand into a package (pyproject.toml, a CLI, tests, CI) forced me to understand every command, because a function cannot guess what I meant.
 
