@@ -108,6 +108,10 @@ dock2dyn/
 └── pyproject.toml
 ```
 
+## Testing
+
+Unit tests (`pytest`) cover the Vina output parsers and run in CI on every push. The full pipeline (docking, GROMACS MD, analysis, report) needs Vina, GROMACS and AmberTools, so it was verified locally with `dock2dyn run` on the 181L demo system (10 ps smoke test) and with a separate 500 ps production run.
+
 ## Status and roadmap
 
 - [x] Docking wrapper and `dock2dyn dock` command
