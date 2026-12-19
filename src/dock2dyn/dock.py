@@ -73,3 +73,12 @@ def run_vina(receptor, ligand, center, out, size=(20, 20, 20),
         "--seed", str(seed), "--out", str(out),
     ]
     return parse_vina_log(_run(cmd))
+
+
+def read_poses(pdbqt) -> list[Pose]:
+    """Read the docking scores that Vina stores in a docked PDBQT file."""
+    poses = []
+    for line in open(pdbqt):
+        if line.startswith("REMARK VINA RESULT"):
+            poses.append(Pose(len(poses) + 1, float(line.split()[3])))
+    return poses
