@@ -1,5 +1,7 @@
 # dock2dyn
 
+[![CI](https://github.com/tanusri-trying/dock2dyn/actions/workflows/ci.yml/badge.svg)](https://github.com/tanusri-trying/dock2dyn/actions)
+
 Automated docking-to-molecular-dynamics pipeline: **AutoDock Vina → GROMACS → MDAnalysis → HTML report**.
 
 Given a protein and a ligand, dock2dyn docks the ligand, builds a solvated simulation system with GAFF2 ligand parameters, runs equilibration and production MD, and summarises the trajectory in one self-contained HTML report.
@@ -112,8 +114,8 @@ dock2dyn/
 - [x] Ligand parametrisation and system building (acpype, GROMACS)
 - [x] EM, NVT, NPT and production templates
 - [x] Trajectory analysis and HTML report
-- [ ] `dock2dyn md`, `dock2dyn report` and one-command `dock2dyn run`
-- [ ] Continuous integration (GitHub Actions)
+- [x] `dock2dyn md`, `dock2dyn report` and one-command `dock2dyn run`
+- [x] Continuous integration (GitHub Actions)
 - [ ] MM-PBSA binding free energy (gmx_MMPBSA)
 - [ ] Multi-ligand screening with one report per ligand
 
