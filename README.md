@@ -67,6 +67,13 @@ dock2dyn dock --protein protein.pdb --smiles "c1ccccc1" \
               --pocket-ref ligand_crystal.pdb --outdir results
 ```
 
+Or run the whole pipeline (docking, MD and report) with one command:
+
+```bash
+dock2dyn run --protein protein.pdb --smiles "c1ccccc1" \
+             --pocket-ref ligand_crystal.pdb --outdir my_run --nsteps 250000
+```
+
 Build the system and run the MD stages from Python:
 
 ```python
@@ -83,18 +90,21 @@ summary = run_analysis(structure, trajectory, "run/analysis")
 ```
 
 ## Project layout
+
+```
 dock2dyn/
 ├── src/dock2dyn/
-│ ├── cli.py # dock2dyn dock command (Typer)
-│ ├── dock.py # Vina wrapper, pocket centre, result parser
-│ ├── md_setup.py # acpype, GROMACS system build, EM/NVT/NPT/production
-│ ├── analysis.py # MDAnalysis: RMSD, RMSF, Rg, contacts, plots
-│ ├── report.py # Jinja2 HTML report
-│ └── templates/ # .mdp files and report.html
-├── examples/ # demo system 181L and example output
+│   ├── cli.py          # dock2dyn dock / md / report / run commands (Typer)
+│   ├── dock.py         # Vina wrapper, pocket centre, result parser
+│   ├── md_setup.py     # acpype, GROMACS system build, EM/NVT/NPT/production
+│   ├── analysis.py     # MDAnalysis: RMSD, RMSF, Rg, contacts, plots
+│   ├── report.py       # Jinja2 HTML report
+│   └── templates/      # .mdp files and report.html
+├── examples/           # demo system 181L and example output
 ├── tests/
 ├── environment.yml
 └── pyproject.toml
+```
 
 ## Status and roadmap
 
